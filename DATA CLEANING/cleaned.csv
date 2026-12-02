@@ -1,0 +1,4 @@
+record_id,customer,amount,transaction_date,active
+A001,Asha,1250.0,2026-01-15T00:00:00,True
+A002,Ravi,800.0,2026-01-16T00:00:00,False
+A003,Mina,450.5,2026-01-17T00:00:00,False

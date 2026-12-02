@@ -1,0 +1,30 @@
+{
+  "allow_extra_columns": false,
+  "dedupe_keys": [
+    "record_id"
+  ],
+  "columns": {
+    "record_id": {
+      "type": "string",
+      "required": true
+    },
+    "customer": {
+      "type": "string",
+      "required": true
+    },
+    "amount": {
+      "type": "currency",
+      "required": true,
+      "min": 0
+    },
+    "transaction_date": {
+      "type": "date",
+      "format": "%Y-%m-%d",
+      "required": true
+    },
+    "active": {
+      "type": "boolean",
+      "fillna": false
+    }
+  }
+}

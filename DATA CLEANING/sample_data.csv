@@ -1,0 +1,5 @@
+record_id,customer,amount,transaction_date,active
+A001,Asha,"$1,250.00",2026-01-15,yes
+A002,Ravi,"₹800",2026-01-16,no
+A002,Ravi,"₹800",2026-01-16,no
+A003,Mina,"€450.50",2026-01-17,

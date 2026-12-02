@@ -1,0 +1,14 @@
+{
+  "input_rows": 4,
+  "output_rows": 3,
+  "rows_removed_as_duplicates": 1,
+  "missing_values_before_fill": {
+    "active": 1
+  },
+  "missing_values_after_cleaning": {},
+  "validation_error_count": 0,
+  "validation_errors": [],
+  "dedupe_keys": [
+    "record_id"
+  ]
+}

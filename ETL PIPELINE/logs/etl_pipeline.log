@@ -1,0 +1,15 @@
+2026-12-01 11:25:42,973 | INFO | Scheduler started; running every 60 minute(s). Press Ctrl+C to stop.
+2026-12-01 11:25:42,974 | INFO | ETL run started; input=C:\ETL PIPELINE\data\input.csv
+2026-12-01 11:25:43,000 | INFO | ETL run succeeded: extracted=3 loaded=3 skipped=0
+2026-12-01 11:25:43,000 | INFO | Run summary: Status: SUCCESS | Started: 2026-12-01 11:25:42 | Finished: 2026-12-01 11:25:43 | Duration: 0.03 seconds | Rows extracted: 3 | Rows loaded: 3 | Rows skipped (blank/duplicate): 0 | Input: C:\ETL PIPELINE\data\input.csv | CSV output: C:\ETL PIPELINE\output\transformed.csv | SQLite output: C:\ETL PIPELINE\output\etl_results.db | Error: None | 
+2026-12-01 11:25:43,002 | INFO | Email alert skipped: set SMTP_HOST, EMAIL_FROM, and EMAIL_TO to enable it.
+2026-12-01 11:26:20,387 | INFO | Scheduler stopped by user.
+2026-12-01 11:26:40,297 | INFO | ETL run started; input=C:\ETL PIPELINE\data\input.csv
+2026-12-01 11:26:40,308 | INFO | ETL run succeeded: extracted=3 loaded=3 skipped=0
+2026-12-01 11:26:40,308 | INFO | Run summary: Status: SUCCESS | Started: 2026-12-01 11:26:40 | Finished: 2026-12-01 11:26:40 | Duration: 0.01 seconds | Rows extracted: 3 | Rows loaded: 3 | Rows skipped (blank/duplicate): 0 | Input: C:\ETL PIPELINE\data\input.csv | CSV output: C:\ETL PIPELINE\output\transformed.csv | SQLite output: C:\ETL PIPELINE\output\etl_results.db | Error: None | 
+2026-12-01 11:26:40,309 | INFO | Email alert skipped: set SMTP_HOST, EMAIL_FROM, and EMAIL_TO to enable it.
+2026-12-01 11:34:51,672 | INFO | Scheduler started; running every 60 minute(s). Press Ctrl+C to stop.
+2026-12-01 11:34:51,672 | INFO | ETL run started; input=C:\ETL PIPELINE\data\input.csv
+2026-12-01 11:34:51,683 | INFO | ETL run succeeded: extracted=3 loaded=3 skipped=0
+2026-12-01 11:34:51,683 | INFO | Run summary: Status: SUCCESS | Started: 2026-12-01 11:34:51 | Finished: 2026-12-01 11:34:51 | Duration: 0.01 seconds | Rows extracted: 3 | Rows loaded: 3 | Rows skipped (blank/duplicate): 0 | Input: C:\ETL PIPELINE\data\input.csv | CSV output: C:\ETL PIPELINE\output\transformed.csv | SQLite output: C:\ETL PIPELINE\output\etl_results.db | Error: None | 
+2026-12-01 11:34:51,683 | INFO | Email alert skipped: set SMTP_HOST, EMAIL_FROM, and EMAIL_TO to enable it.
